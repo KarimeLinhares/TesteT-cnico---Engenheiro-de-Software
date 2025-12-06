@@ -1,0 +1,155 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap");
+
+.app-container {
+  font-family: "Roboto Flex", sans-serif;
+  min-height: 100vh;
+  padding: 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+    135deg,
+    #01dbff 0%,
+    #012f47 66%,
+    #012233 88%,
+    #040606 100%
+  );
+}
+
+.app-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #e5f0ff;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.form-container {
+  background: rgba(255, 255, 255, 0.302);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  padding: 2rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(255, 255, 255, 0.164);
+  width: 100%;
+  max-width: 68rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.form-description-container {
+  grid-column: span 2;
+  padding: 2rem;
+}
+
+.form-description-text {
+  padding-bottom: 1.5rem;
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #001433;
+  text-align: justify;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/**
+* Form.js container styles
+**/
+
+.form-column-1-container {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.302);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(255, 255, 255, 0.164);
+}
+
+/**
+* preferences.js, features.js, recommendationType.js, RecommendationList.js styles
+**/
+
+.preferences-container,
+.features-container,
+.recommendation-container,
+.recommendation-list-container,
+.recommendation-list-text {
+  margin-bottom: 1rem;
+}
+
+.preferences-title,
+.features-title,
+.recommendation-title,
+.recommendation-list-title {
+  color: #001433;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.recommendation-list-container {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.302);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(255, 255, 255, 0.164);
+}
+
+.recommendation-list-title,
+.recommendation-list-default,
+.recommendation-list-text {
+  text-align: right;
+}
+
+.recommendation-list-spinner-container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+/**
+* Form error message
+**/
+
+.form-error-message {
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  background-color: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  border-radius: 0.5rem;
+  color: #dc2626;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+/**
+* spinner
+**/
+
+.spinner-blue {
+  width: 24px;
+  height: 24px;
+  border: 3px solid rgba(1, 219, 255, 0.2);
+  border-top-color: #01dbff;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
